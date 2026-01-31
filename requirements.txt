@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+requests
+aiogram
+pika
+python-dotenv
